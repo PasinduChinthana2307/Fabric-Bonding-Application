@@ -1,0 +1,14 @@
+{
+    "1111": {
+        "points": 7,
+        "bed_color": "White"
+    },
+    "11": {
+        "points": 6,
+        "bed_color": "Black"
+    },
+    "12": {
+        "points": 7,
+        "bed_color": "Black"
+    }
+}

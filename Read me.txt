@@ -1,0 +1,29 @@
+# Fabric Pattern Automation with PyQt6 & Xinje XDH PLC
+
+This project provides a complete GUI-based system for fabric pattern management and automation using **PyQt6**, **OpenCV**, and **Modbus TCP**. It is designed to interact with **Xinje XDH PLCs**, sending FP64 coordinates for precise motor control.
+
+## Features
+
+- **GUI Navigation**: Multiple windows for Main, Options, Search, Automatic Design, and Part Management.
+- **Part Management**: Add, search, delete parts with metadata (number of points, bed color).
+- **Template Saving**: Save contours, points, and masks for each part.
+- **Automatic Point Generation**: Generate points automatically on images with adjustable margin and number of points.
+- **Shape Matching**: Match new fabric images with reference templates.
+- **PLC Communication**: Send coordinates in **FP64** format via Modbus TCP.
+- **Threaded Execution**: Send points without freezing the GUI.
+- **Live Preview**: View images, points, and results within the application.
+
+## Requirements
+
+- Python 3.10+
+- PyQt6
+- OpenCV (`opencv-python`)
+- NumPy
+- PyModbus (`pymodbus`)
+
+## Installation
+
+```bash
+git clone <your-repo-url>
+cd <repo-folder>
+pip install -r requirements.txt
